@@ -8,14 +8,14 @@ const Header = () => {
     return (
         <MotionTransition position="bottom" className="absolute z-40 inline-block w-full top-5 md:top-10">
             <header>
-                <div className="container justify-between max-w-6xl mx-auto md:flex">
+                <div className="container max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between px-4">
                     <Link href='/'>
-                        <h1 className="my-3 text-4xl font-bold text-center md:text-left">
+                        <h1 className="my-3 text-3xl md:text-4xl font-bold text-center md:text-left">
                             Sebas
                             <span className="text-secondary">Dev</span>
                         </h1>
                     </Link>
-                    <div className="flex items-center justify-center gap-7">
+                    <div className="flex items-center justify-center gap-5 md:gap-7 mt-2 md:mt-0">
                         {socialNetworks.map(({ logo, src, id }) => (
                             <Link
                                 key={id}

@@ -22,7 +22,7 @@ export const CoverParticles = () => {
             <Particles
                 id="tsparticles"
                 options={{
-                    fpsLimit: 120,
+                    fpsLimit: 60,
                     interactivity: {
                         events: {
                             onClick: {

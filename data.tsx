@@ -1,31 +1,24 @@
 import { BookText, CodeSquare, HomeIcon, UserRound, Linkedin, Twitter, Rss, Twitch, Youtube, Crop, Pencil, Computer, Book, Rocket, Speech } from "lucide-react";
+import { FaTiktok, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 
 export const socialNetworks = [
+    
     {
         id: 1,
-        logo: <Youtube size={30} strokeWidth={1} />,
-        src: "#!",
+        logo: <FaLinkedinIn size={30} strokeWidth={1} />,
+        src: "https://www.linkedin.com/in/sebastian-perdomo-0165bb32a/",
     },
     {
         id: 2,
-        logo: <Linkedin size={30} strokeWidth={1} />,
-        src: "#!",
+        logo: <FaTiktok  size={30} strokeWidth={1} />,
+        src: "https://www.tiktok.com/@choco_dev?is_from_webapp=1&sender_device=pc",
     },
-    {
+     {
         id: 3,
-        logo: <Twitter size={30} strokeWidth={1} />,
-        src: "#!",
+        logo: <FaWhatsapp  size={30} strokeWidth={1} />,
+        src: "https://wa.me/573134800728",
     },
-    {
-        id: 4,
-        logo: <Rss size={30} strokeWidth={1} />,
-        src: "#!",
-    },
-    {
-        id: 5,
-        logo: <Twitch size={30} strokeWidth={1} />,
-        src: "#!",
-    },
+    
 ];
 
 
@@ -66,62 +59,63 @@ export const dataAboutPage = [
     {
         id: 1,
         title: "Frontend Developer",
-        subtitle: "TechSolutions",
-        description: "Colabora con un equipo dinámico para desarrollar interfaces de usuario atractivas y funcionales que impulsen el éxito de nuestros clientes en el mundo digital.",
-        date: "Nov 2023 ",
+        subtitle: "Proyecto Talking English",
+        description: "Desarrollo de software a la medida con interfaz interactiva y responsiva para la plataforma de Talking English con gestion de colegios, ususarios y digitalizando los libros fisicos, creando una experiencia de usuario fluida y atractiva, con minijuegos que mejoren el aprendizaje del idioma.",
+        date: "Actualidad ",
     },
     {
         id: 2,
-        title: "Creador de Experiencias Digitales",
-        subtitle: "PixelCrafters",
-        description: "Trabaja en proyectos emocionantes que desafían los límites de la creatividad y la tecnología. Únete a nosotros mientras creamos experiencias digitales cautivadoras que inspiran y cautivan a nuestros usuarios.",
-        date: "May 2021",
+        title: "FullStack Developer",
+        subtitle: "Proyecto Plataforma - Colegio Travesuras con Amor",
+        description: "Desarrollo del LMS para el Colegio Travesuras con Amor, un software a la medida que incluyó la gestión de estudiantes y profesores, la creación de boletines personalizados y un sistema de eventos con recordatorios automáticos por correo. El proyecto fue diseñado de manera interactiva y totalmente adaptada a las necesidades del Colegio.",
+        date: "May 2025",
     },
     {
         id: 3,
-        title: "Especialista en Desarrollo Frontend",
-        subtitle: "CodeForge Solutions",
-        description: "Como desarrollador frontend, tendrás la oportunidad de colaborar en proyectos diversos y desafiantes que te permitirán expandir tus habilidades y dejar tu huella en el mundo digital.",
-        date: "Ago 2019",
+        title: "Pasantias Backend Developer",
+        subtitle: "Neo Software Development",
+        description: "Desarrolló el backend de un sistema de gestión de eventos con Golang, priorizando la eficiencia y escalabilidad, mediante la implementación de servicios API REST que aseguraron una comunicación confiable entre sistemas. Gestionó el control de versiones con Git y GitHub, optimizó procesos internos y la gestión de solicitudes HTTP para maximizar el rendimiento, y realizó ajustes en los entornos de desarrollo y producción, garantizando estabilidad y eficiencia en el despliegue del proyecto.",
+        date: "Dic 2023",
     },
     {
         id: 4,
-        title: "Prácticas Grado",
-        subtitle: "WebWizards Inc.",
-        description: "Únete a nosotros mientras creamos sitios web y aplicaciones interactivas que sorprenden y deleitan a nuestros clientes. Si tienes pasión por el diseño y la programación, y disfrutas colaborar en un entorno creativo, ¡queremos conocerte!        ",
-        date: "Mar 2018",
+        title: "Tecnólogo en Desarrollo de Sistemas de Información y Redes",
+        subtitle: "Fundacion Escuela Tecnologica de Neiva (FET)",
+        description: "Diseño e implementación de sistemas de información mediante herramientas de programación, participación activa en proyectos de ingeniería de software. Diseño lógico y físico de redes WAN, diagnóstico y evaluación de la eficiencia de software, y en la selección de hardware para la automatización o actualización de procesos. Además, poseo experiencia en el diseño e implementación de páginas web.",
+        date: "Dic 2023",
+    },
+    {
+        id: 5,
+        title: "Técnico Profesional en Soportes en Sistemas Informáticos",
+        subtitle: "Fundacion Escuela Tecnologica de Neiva (FET)",
+        description: "Técnico en sistemas, con formación en mantenimiento preventivo y correctivo de equipos de cómputo e impresoras, instalación y configuración de sistemas, soporte a aplicativos, redes de área local y bases de datos básicas, experiencia como asistente en desarrollo de software e instructor en el Sistema de Gestión de la Calidad, lo que me permite desempeñarme con solvencia en el ámbito tecnológico y proyectarme hacia un futuro tecnólogo en desarrollo de software.       ",
+        date: "Dic 2022",
     },
 ]
 
 export const dataCounter = [
     {
         id: 0,
-        endCounter: 10,
+        endCounter: 2,
         text: "Años de experiencia",
         lineRight: true,
         lineRightMobile: true,
     },
     {
         id: 1,
-        endCounter: 80,
+        endCounter: 12,
         text: "Clientes satisfechos",
         lineRight: true,
         lineRightMobile: false,
     },
     {
         id: 2,
-        endCounter: 220,
+        endCounter: 6,
         text: "Proyectos finalizados",
         lineRight: true,
         lineRightMobile: true,
     },
-    {
-        id: 3,
-        endCounter: 30,
-        text: "Premios ganadores",
-        lineRight: false,
-        lineRightMobile: false,
-    },
+    
 ];
 
 export const serviceData = [
@@ -140,16 +134,7 @@ export const serviceData = [
         title: "Desarrollo web",
         description: "Diseño y desarrollo de sitios web a medida, adaptados a tus necesidades",
     },
-    {
-        icon: <Book />,
-        title: "Copywriting",
-        description: "Creación de contenido persuasivo y atractivo que capta la atención de tu audiencia",
-    },
-    {
-        icon: <Rocket />,
-        title: "SEO",
-        description: "Optimización de tu presencia en línea mediante estrategias de SEO avanzadas, ",
-    },
+    
 ];
 
 export const dataPortfolio = [
