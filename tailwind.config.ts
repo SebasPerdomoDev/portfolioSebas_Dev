@@ -9,7 +9,7 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        secondary: "#f5741c",
+        secondary: "#24c8c1",
         darkBg: "#131424",
       },
       backgroundImage: {
