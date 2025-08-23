@@ -14,9 +14,7 @@ const Introduction = () => {
   // Cerrar dropdown al hacer click fuera o con Escape
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
-      if (hvRef.current && !hvRef.current.contains(e.target as Node)) {
-        setOpen(false);
-      }
+      if (hvRef.current && !hvRef.current.contains(e.target as Node)) setOpen(false);
     };
     const handleEsc = (e: KeyboardEvent) => {
       if (e.key === "Escape") setOpen(false);
@@ -30,52 +28,62 @@ const Introduction = () => {
   }, []);
 
   return (
-    <div className="z-20 w-full bg-darkBg/60">
-      <div className="z-20 grid items-center h-full p-6 py-10 md:py-0 md:grid-cols-2 gap-8">
-        <div className="flex justify-center md:justify-end relative">
-          <Image
-                className="rounded-full transition-all duration-300 w-[320px] h-[320px] sm:w-[400px] sm:h-[400px] object-cover relative z-10"
-                src="/home-4.png"
-                priority
-                width={400}
-                height={400}
-                alt="Avatar"
-                />
-
+    <section className="relative z-20 w-full bg-darkBg/60">
+      <div className=" mt-32 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-4 py-8 sm:px-6 md:py-12 lg:grid-cols-2 lg:gap-12 lg:px-8 xl:gap-16">
+        {/* Avatar */}
+        <div className="order-1 flex w-full items-center justify-center lg:order-none lg:justify-end">
+          <div className="relative">
+            <Image
+              className="rounded-full transition-all duration-300 object-cover"
+              src="/home-4.png"
+              priority
+              alt="Avatar"
+              width={560} // ancho base para cálculos internos
+              height={560}
+              sizes="(max-width: 640px) 56vw,
+                     (max-width: 1024px) 42vw,
+                     (max-width: 1536px) 36vw,
+                     560px"
+              // Tamaños responsivos controlados por el contenedor
+              style={{ width: "min(56vw, 560px)", height: "auto" }}
+            />
+            {/* Halo/blur opcional; quítalo si no lo usas */}
+            <div className="pointer-events-none absolute inset-0 -z-10 rounded-full blur-2xl opacity-30"
+                 style={{ background: "radial-gradient(40% 40% at 50% 50%, var(--tw-shadow-color, #24c8c1), transparent)" }} />
+          </div>
         </div>
 
-        <div className="flex flex-col justify-center max-w-md w-full">
-          <h1 className="mb-5 text-2xl leading-tight text-center md:text-left md:text-4xl md:mb-10">
-            Cada idea es un comienzo, <br />
+        {/* Texto / CTAs */}
+        <div className="flex w-full max-w-2xl flex-col justify-center">
+          <h1 className="mb-4 text-center font-semibold leading-tight md:text-left
+                         text-[clamp(1.5rem,3.5vw,2.5rem)]">
+            Cada idea es un comienzo,<br />
             <TypeAnimation
               sequence={[
-                "Conviertela en código",
-                1000,
-                "Conviertela en diseño",
-                1000,
-                "Conviertela en experiencia",
-                1000,
-                "Conviertela en realidad",
-                1000,
+                "Conviértela en código", 1000,
+                "Conviértela en diseño", 1000,
+                "Conviértela en experiencia", 1000,
+                "Conviértela en realidad", 1000,
               ]}
               wrapper="span"
               speed={50}
               repeat={Infinity}
-              className="font-bold text-secondary"
+              className="font-extrabold text-secondary"
             />
           </h1>
 
-          <p className="mx-auto mb-2 text-lg md:text-xl md:mx-0 md:mb-8 text-center md:text-left">
-            Soy desarrollador frontend con más de 2 años de experiencia,
-            especializado en <b>React y Tailwind CSS,</b> creando interfaces
-            modernas que inspiran y conectan con las personas,{" "}
-            <b>si lo piensas lo creamos</b>
+          <p className="mx-auto mb-6 text-center md:mx-0 md:text-left
+                        text-[clamp(0.95rem,2.2vw,1.15rem)] opacity-90">
+            Soy desarrollador frontend con más de 2 años de experiencia, especializado en
+            <b> React y Tailwind CSS</b>, creando interfaces modernas que inspiran y conectan
+            con las personas. <b>Si lo piensas, lo creamos.</b>
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:justify-start md:gap-10 w-full">
+          {/* Botones */}
+          <div className="flex w-full flex-wrap items-center justify-center gap-3 md:justify-start">
             <Link
               href="/portfolio"
-              className="px-3 py-2 my-2 transition-all border-2 cursor-pointer text-md w-full sm:w-fit rounded-xl hover:shadow-xl hover:shadow-white/50 text-center flex items-center justify-center gap-2"
+              className="flex w-full items-center justify-center gap-2 rounded-xl border-2 px-4 py-2 text-md transition-all hover:shadow-xl hover:shadow-white/40 sm:w-auto"
             >
               <FaProjectDiagram size={20} />
               <b>Proyectos</b>
@@ -85,61 +93,90 @@ const Introduction = () => {
               href="https://wa.me/573134800728"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 py-2 my-2 transition-all border-2 cursor-pointer text-md w-full sm:w-fit text-green-500 border-green-500 rounded-xl hover:shadow-xl hover:shadow-green-500 text-center flex items-center justify-center gap-2"
+              className="flex w-full items-center justify-center gap-2 rounded-xl border-2 border-green-500 px-4 py-2 text-md text-green-500 transition-all hover:shadow-xl hover:shadow-green-500 sm:w-auto"
             >
               <FaPhone size={18} />
               <b>Contáctame</b>
             </Link>
 
-           {/* HV con dropdown */}
-<div className="relative w-full sm:w-auto z-[9999]" ref={hvRef}>
-  <button
-    type="button"
-    onClick={() => setOpen(v => !v)}
-    className="px-3 py-2 my-2 transition-all border-2 cursor-pointer text-md w-full sm:w-fit text-secondary border-secondary rounded-xl hover:shadow-xl hover:shadow-secondary text-center flex items-center justify-center gap-2"
-    aria-haspopup="menu"
-    aria-expanded={open}
-  >
-    <FaDownload size={18} />
-    <b>HV</b>
-  </button>
+            {/* HV con dropdown */}
+            <div className="relative z-[60] w-full sm:w-auto" ref={hvRef}>
+              <button
+                type="button"
+                onClick={() => setOpen((v) => !v)}
+                className="flex w-full items-center justify-center gap-2 rounded-xl border-2 border-secondary px-4 py-2 text-md text-secondary transition-all hover:shadow-xl hover:shadow-secondary sm:w-auto"
+                aria-haspopup="menu"
+                aria-expanded={open}
+                aria-controls="hv-menu"
+              >
+                <FaDownload size={18} />
+                <b>HV</b>
+              </button>
 
-  {open && (
-    <div
-      role="menu"
-      className="absolute right-0 top-full mt-2 w-44 bg-black/80 border border-secondary rounded-xl text-white shadow-xl overflow-hidden pointer-events-auto z-[9999]"
-    >
-      <a
-        href="/docs/hv-spanish.pdf"
-        download
-        role="menuitem"
-        className="block px-4 py-2 text-sm hover:bg-secondary"
-        onMouseDown={(e) => { e.stopPropagation(); setOpen(false); }}
-        rel="noopener noreferrer"
-      >
-        Español (PDF)
-      </a>
+              {open && (
+                <div
+                  id="hv-menu"
+                  role="menu"
+                  className="absolute right-0 top-full mt-2 w-64 overflow-hidden rounded-xl border border-secondary bg-black/85 text-white shadow-2xl backdrop-blur"
+                  onMouseDown={(e) => e.stopPropagation()}
+                >
+                  {/* Español */}
+                  <div className="px-4 py-2 text-sm font-bold opacity-70">Español</div>
+                  <div className="flex">
+                    <a
+                      href="/docs/hv-spanish.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      role="menuitem"
+                      className="block w-1/2 px-4 py-2 text-center text-sm hover:bg-secondary/80"
+                      onClick={() => setOpen(false)}
+                    >
+                      Ver
+                    </a>
+                    <a
+                      href="/docs/hv-spanish.pdf"
+                      download
+                      role="menuitem"
+                      className="block w-1/2 px-4 py-2 text-center text-sm hover:bg-secondary/80"
+                      onClick={() => setOpen(false)}
+                    >
+                      Descargar
+                    </a>
+                  </div>
 
-      <a
-        href="/docs/HV-English.pdf"
-        download
-        role="menuitem"
-        className="block px-4 py-2 text-sm hover:bg-secondary"
-        onMouseDown={(e) => { e.stopPropagation(); setOpen(false); }}
-        rel="noopener noreferrer"
-      >
-        English (PDF)
-      </a>
-    </div>
-  )}
-</div>
-{/* Fin HV */}
-
-
+                  {/* Inglés */}
+                  <div className="border-t border-white/10 px-4 py-2 text-sm font-bold opacity-70">
+                    English
+                  </div>
+                  <div className="flex">
+                    <a
+                      href="/docs/hv-english.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      role="menuitem"
+                      className="block w-1/2 px-4 py-2 text-center text-sm hover:bg-secondary/80"
+                      onClick={() => setOpen(false)}
+                    >
+                      View
+                    </a>
+                    <a
+                      href="/docs/hv-english.pdf"
+                      download
+                      role="menuitem"
+                      className="block w-1/2 px-4 py-2 text-center text-sm hover:bg-secondary/80"
+                      onClick={() => setOpen(false)}
+                    >
+                      Download
+                    </a>
+                  </div>
+                </div>
+              )}
+            </div>
+            {/* Fin HV */}
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

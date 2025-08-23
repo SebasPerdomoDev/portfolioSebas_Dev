@@ -8,7 +8,7 @@ const Header = () => {
     return (
         <MotionTransition position="bottom" className="absolute z-40 inline-block w-full top-5 md:top-10">
             <header>
-                <div className="container max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between px-4">
+                <div className=" container max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between px-4">
                     <Link href='/'>
                         <h1 className="my-3 text-3xl md:text-4xl font-bold text-center md:text-left">
                             Sebas

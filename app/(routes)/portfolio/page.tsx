@@ -8,7 +8,7 @@ import CircleImage from "@/components/circle-image";
 import TransitionPage from "@/components/transition-page";
 import ContainerPage from "@/components/container-page";
 import PortfolioBox from "@/components/portfolio-box";
-
+import { Avatar2 } from "@/components/avatar2";
 
 const PortfolioPage = () => {
 
@@ -26,6 +26,7 @@ const PortfolioPage = () => {
                     ))}
                 </div>
             </div>
+             <Avatar2 />
         </ContainerPage>
     );
 }
