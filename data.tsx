@@ -47,12 +47,7 @@ export const itemsNavbar = [
         icon: <CodeSquare size={25} color="#fff" strokeWidth={1} />,
         link: "/portfolio",
     },
-    {
-        id: 5,
-        title: "Home",
-        icon: <Speech size={25} color="#fff" strokeWidth={1} />,
-        link: "/testimonials",
-    },
+    
 ];
 
 export const dataAboutPage = [
@@ -61,7 +56,7 @@ export const dataAboutPage = [
         title: "Frontend Developer",
         subtitle: "Proyecto Talking English",
         description: "Desarrollo de software a la medida con interfaz interactiva y responsiva para la plataforma de Talking English con gestion de colegios, ususarios y digitalizando los libros fisicos, creando una experiencia de usuario fluida y atractiva, con minijuegos que mejoren el aprendizaje del idioma.",
-        date: "Actualidad ",
+        date: "Hoy",
     },
     {
         id: 2,
@@ -140,60 +135,34 @@ export const serviceData = [
 export const dataPortfolio = [
     {
         id: 1,
-        title: "Web Pro",
-        image: "/image-1.jpg",
+        title: "Proyecto Talking English",
+        image: "/image-1.png",
         urlGithub: "#!",
         urlDemo: "#!",
     },
     {
         id: 2,
-        title: "Desarrollo Web Ágil",
-        image: "/image-2.jpg",
+        title: "Plataforma Educativa",
+        image: "/image-2.png",
         urlGithub: "#!",
         urlDemo: "#!",
     },
     {
         id: 3,
-        title: "Estrategias Web",
-        image: "/image-3.jpg",
+        title: "Gestor de eventos",
+        image: "/image-3.png",
         urlGithub: "#!",
         urlDemo: "#!",
     },
     {
         id: 4,
-        title: "Ideas Creativas",
-        image: "/image-4.jpg",
+        title: "E-commerce",
+        image: "/image-4.png",
         urlGithub: "#!",
         urlDemo: "#!",
     },
-    {
-        id: 5,
-        title: "Webs Impactantes",
-        image: "/image-5.jpg",
-        urlGithub: "#!",
-        urlDemo: "#!",
-    },
-    {
-        id: 6,
-        title: "Web Dinámica",
-        image: "/image-6.jpg",
-        urlGithub: "#!",
-        urlDemo: "#!",
-    },
-    {
-        id: 7,
-        title: "Dark Web ",
-        image: "/image-7.jpg",
-        urlGithub: "#!",
-        urlDemo: "#!",
-    },
-    {
-        id: 8,
-        title: "E-commerce web",
-        image: "/image-8.jpg",
-        urlGithub: "#!",
-        urlDemo: "#!",
-    }
+    
+    
 ];
 
 export const dataTestimonials = [
