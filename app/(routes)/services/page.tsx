@@ -14,9 +14,9 @@ const ServicesPage = () => {
           grid items-center justify-center
           min-h-screen max-w-5xl gap-6 mx-auto
           md:grid-cols-2
-          pt-20 sm:pt-24 md:pt-28
+          pt-44 sm:pt-28 md:pt-32
           px-4 sm:px-6
-        "
+              "
       >
         {/* Columna texto */}
         <div className="w-full">
@@ -69,7 +69,7 @@ const ServicesPage = () => {
         </div>
 
         {/* SLIDER */}
-        <div className="w-full">
+        <div className="w-full ">
           <SliderServices />
         </div>
        
