@@ -38,14 +38,14 @@ const Introduction = () => {
               src="/home-4.png"
               priority
               alt="Avatar"
-              width={560} // ancho base para cálculos internos
-              height={560}
-              sizes="(max-width: 640px) 56vw,
-                     (max-width: 1024px) 42vw,
-                     (max-width: 1536px) 36vw,
-                     560px"
+              width={320} // ancho base para cálculos internos
+              height={320}
+              sizes="(max-width: 640px) 40vw,
+                     (max-width: 1024px) 30vw,
+                     (max-width: 1536px) 24vw,
+                     320px"
               // Tamaños responsivos controlados por el contenedor
-              style={{ width: "min(56vw, 560px)", height: "auto" }}
+              style={{ width: "min(40vw, 320px)", height: "auto" }}
             />
             {/* Halo/blur opcional; quítalo si no lo usas */}
             <div className="pointer-events-none absolute inset-0 -z-10 rounded-full blur-2xl opacity-30"
